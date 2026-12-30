@@ -4,10 +4,10 @@
 Install into the environment that already has IBM CPLEX (SciPy >=1.9):
 python -m pip install numpy pandas scipy matplotlib scikit-learn networkx OpenDSSDirect.py psutil threadpoolctl
 Do not replace the licensed cplex module with the size-limited pip edition.
-python LI4DER_v2.4.py --data-dir "path/to/OpenDSS Model" --mode baseline
-python LI4DER_v2.4.py --mode sensitivity --season winter --pmax 0.25 --limit 3
-python LI4DER_v2.4.py --mode aggregate
-python LI4DER_v2.4.py --mode diagnostics --n-scenarios 10
+python LI4DER.py --data-dir "path/to/OpenDSS Model" --mode baseline
+python LI4DER.py --mode sensitivity --season winter --pmax 0.25 --limit 3
+python LI4DER.py --mode aggregate
+python LI4DER.py --mode diagnostics --n-scenarios 10
 See --help. All modes are local. No manuscript edits. The economic certificate
 may skip full sensitivity solves only when a strict technology-wise upper
 bound proves the zero investment optimal and the no-DER AC reference passes.
