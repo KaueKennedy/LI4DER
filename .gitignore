@@ -1,0 +1,26 @@
+# Python virtual environment
+/venv310/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# CPLEX local installation
+/cplex_lib/
+
+# Source code: keep only the main script
+/code/*
+!/code/LI4DER.py
+
+# Iowa distribution network: ignore original model files
+/Iowa_Distribution_Test_Systems/**
+
+# Allow access to the profile directory
+!/Iowa_Distribution_Test_Systems/OpenDSS Model/
+!/Iowa_Distribution_Test_Systems/OpenDSS Model/OpenDSS Model/
+
+# Custom annual profiles
+!/Iowa_Distribution_Test_Systems/OpenDSS Model/OpenDSS Model/perfil_carga_real.csv
+!/Iowa_Distribution_Test_Systems/OpenDSS Model/OpenDSS Model/perfil_eolico_fixo.csv
+!/Iowa_Distribution_Test_Systems/OpenDSS Model/OpenDSS Model/perfil_precos_real.csv
+!/Iowa_Distribution_Test_Systems/OpenDSS Model/OpenDSS Model/perfil_solar_fixo.csv
